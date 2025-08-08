@@ -1,4 +1,4 @@
-# Code for: Scaling Trust: Veracity-Driven Defect Detection in Entity Search
+# Code and data for the CIKM 2025 paper: Scaling Trust: Veracity-Driven Defect Detection in Entity Search
 
 This repository contains the code and the data related to the paper "Scaling Trust: Veracity-Driven Defect Detection in Entity Search" submitted at CIKM'25.
 The runs related to DBpedia-entity v2 can be downloaded [here](https://github.com/iai-group/DBpedia-Entity/tree/master/runs/v2)
