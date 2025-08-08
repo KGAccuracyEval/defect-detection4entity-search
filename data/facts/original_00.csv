@@ -1,0 +1,542 @@
+qid,model,entity,predicate,object,id,rank,triple_embedding,prediction,replace
+INEX_LD-2010043,ranking_rel_t100_d2_cv,Santa_Sangre,producer,Claudio_Argento,22,1,"[array([-0.074705  ,  0.02660473, -0.05470597, ..., -0.1091518 ,
+        0.00586811, -0.05638141], dtype=float32)]",[0.6016033110275899],False
+INEX_LD-2010043,ranking_rel_t100_d2_cv,Santa_Sangre,musicComposer,Simon_Boswell,21,2,"[array([-0.074705  ,  0.02660473, -0.05470597, ...,  0.00555001,
+        0.03101378, -0.09156119], dtype=float32)]",[0.5556683582320844],False
+INEX_LD-2010043,ranking_rel_t100_d2_cv,Santa_Sangre,director,Alejandro_Jodorowsky,20,3,"[array([-0.074705  ,  0.02660473, -0.05470597, ..., -0.02961926,
+       -0.0098243 ,  0.00232467], dtype=float32)]",[0.7554130521670018],False
+INEX_LD-2010043,ranking_rel_t100_d2_cv,Santa_Sangre,starring,Cristóbal_Jodorowsky,26,4,"[array([-0.074705  ,  0.02660473, -0.05470597, ...,  0.04430565,
+        0.04430566,  0.04172237], dtype=float32)]",[0.5843177554264699],False
+INEX_LD-2010043,ranking_rel_t100_d2_cv,Santa_Sangre,writer,Claudio_Argento,29,5,"[array([-0.074705  ,  0.02660473, -0.05470597, ..., -0.1091518 ,
+        0.00586811, -0.05638141], dtype=float32)]",[0.48711289885193454],True
+INEX_LD-20120121,relin,Prawn_cracker,ingredientName,"Deep fried dried starch and other ingredients, the most popular is pra",67,1,"[array([-0.00704349, -0.01413254, -0.07496905, ...,  0.01656074,
+        0.01681814,  0.00733289], dtype=float32)]",[0.5029034284010564],False
+INEX_LD-20120121,relin,Prawn_cracker,creator,Traditional food,73,2,"[array([-0.00704349, -0.01413254, -0.07496905, ...,  0.04491881,
+       -0.04491881,  0.04472758], dtype=float32)]",[0.552851075778905],False
+INEX_LD-20120121,relin,Prawn_cracker,variations,Different variations according to ingredients,76,3,"[array([-0.00704349, -0.01413254, -0.07496905, ..., -0.05545133,
+       -0.0504979 , -0.05049788], dtype=float32)]",[0.6787895006194745],False
+INEX_LD-20120121,relin,Prawn_cracker,region,East_Asia | Netherlands | Southeast_Asia,68 | 69 | 70,4 | 5 | 6,"[array([-0.00704349, -0.01413254, -0.07496905, ...,  0.08896107,
+        0.00624309,  0.01138974], dtype=float32), array([-0.00704349, -0.01413254, -0.07496905, ..., -0.06680615,
+        0.10515086, -0.07054196], dtype=float32), array([-0.00704349, -0.01413254, -0.07496905, ..., -0.08013641,
+        0.03134836, -0.03202335], dtype=float32)]","[0.5546138328567182, 0.5760544729486142, 0.5452732038751279]",False
+INEX_LD-20120121,relin,Prawn_cracker,course,Snack,72,7,"[array([-0.00704349, -0.01413254, -0.07496905, ...,  0.00387722,
+       -0.08145199, -0.00384408], dtype=float32)]",[0.44163420471102344],True
+INEX_LD-20120122,ranking_imp_t100_d2_cv,Cold_Food_Festival,nick,Cold Food Festival,90,1,"[array([-0.04952934,  0.04275007, -0.11093573, ...,  0.02126918,
+        0.02126225, -0.02107666], dtype=float32)]",[0.47261729511171924],True
+INEX_LD-20120122,ranking_imp_t100_d2_cv,Cold_Food_Festival,officialName,Hanshi Festival,87,2,"[array([-0.04952934,  0.04275007, -0.11093573, ...,  0.07739302,
+       -0.07715566,  0.07671558], dtype=float32)]",[0.5049839434281026],False
+INEX_LD-20120122,ranking_imp_t100_d2_cv,Cold_Food_Festival,frequency,annual,81,3,"[array([-0.04952934,  0.04275007, -0.11093573, ...,  0.04167461,
+       -0.04167458, -0.03986296], dtype=float32)]",[0.37874154421240436],True
+INEX_LD-20120122,ranking_imp_t100_d2_cv,Cold_Food_Festival,hangul,한식,82,4,"[array([-0.04952934,  0.04275007, -0.11093573, ..., -0.04565538,
+        0.06168001, -0.0456392 ], dtype=float32)]",[0.533881923656169],False
+INEX_LD-20120122,ranking_imp_t100_d2_cv,Cold_Food_Festival,hanja,寒食,83,5,"[array([-0.04952934,  0.04275007, -0.11093573, ...,  0.06003871,
+       -0.06008359, -0.00751257], dtype=float32)]",[0.595130976761881],False
+INEX_LD-20120222,relin,Sophocles_Papas,placeOfBirth,"Sopiki, Greece",134,1,"[array([-0.03728076, -0.00701712,  0.02253431, ...,  0.00032879,
+       -0.03482739,  0.00292271], dtype=float32)]",[0.6183075760558282],False
+INEX_LD-20120222,relin,Sophocles_Papas,placeOfDeath,"Alexandria, Virginia, USA",135,2,"[array([-0.03728076, -0.00701712,  0.02253431, ..., -0.04574738,
+        0.04568245, -0.0471392 ], dtype=float32)]",[0.5067181256666814],False
+INEX_LD-20120222,relin,Sophocles_Papas,shortDescription,Greek musician,136,3,"[array([-0.03728076, -0.00701712,  0.02253431, ..., -0.04230003,
+        0.04450424, -0.0422941 ], dtype=float32)]",[0.5068516400709783],False
+INEX_LD-20120222,relin,Sophocles_Papas,date,October 2010,131,4,"[array([-0.03728076, -0.00701712,  0.02253431, ...,  0.07184859,
+        0.04297918,  0.0681032 ], dtype=float32)]",[0.47889152588993655],True
+INEX_LD-20120222,relin,Sophocles_Papas,bot,H3llBot,130,5,"[array([-0.03728076, -0.00701712,  0.02253431, ..., -0.05988609,
+        0.04210221, -0.04210221], dtype=float32)]",[0.47052056762129413],True
+INEX_LD-20120311,ranking_utility_t100_d3_cv,Rodolfo_Biagi,birthDate,1906-03-14,137,1,"[array([-0.01685926, -0.00590457, -0.084248  , ..., -0.06618329,
+       -0.09930938,  0.06887404], dtype=float32)]",[0.5255884793654119],False
+INEX_LD-20120311,ranking_utility_t100_d3_cv,Rodolfo_Biagi,shortDescription,Argentine musician,145,2,"[array([-0.01685926, -0.00590457, -0.084248  , ...,  0.08992852,
+        0.01500776, -0.01501673], dtype=float32)]",[0.5085016680017148],False
+INEX_LD-20120311,ranking_utility_t100_d3_cv,Rodolfo_Biagi,birthYear,1906,139,3,"[array([-0.01685926, -0.00590457, -0.084248  , ...,  0.04538697,
+       -0.06630296,  0.04470812], dtype=float32)]",[0.6054151100173627],False
+INEX_LD-20120311,ranking_utility_t100_d3_cv,Rodolfo_Biagi,placeOfBirth,Buenos_Aires,144,4,"[array([-0.01685926, -0.00590457, -0.084248  , ...,  0.05789826,
+        0.06950221, -0.05400109], dtype=float32)]",[0.6383389798060094],False
+INEX_LD-20120311,ranking_utility_t100_d3_cv,Rodolfo_Biagi,deathDate,1969-09-24,140,5,"[array([-0.01685926, -0.00590457, -0.084248  , ..., -0.08310372,
+       -0.06698686,  0.01624213], dtype=float32)]",[0.22671578499228107],True
+INEX_LD-20120312,ranking_utility_t100_d3_cv,In-tango,genre,Tango_music | Dance-pop,150 | 149,1 | 5,"[array([-0.05275665,  0.00316093,  0.07218137, ..., -0.04956264,
+        0.00418267, -0.0038423 ], dtype=float32), array([-0.05275665,  0.00316093,  0.07218137, ...,  0.03010379,
+        0.04009637,  0.0386225 ], dtype=float32)]","[0.5705957957610522, 0.5361025971427594]",False
+INEX_LD-20120312,ranking_utility_t100_d3_cv,In-tango,producer,Alfredo Larry Pignagnoli,158,2,"[array([-0.05275665,  0.00316093,  0.07218137, ..., -0.10681298,
+        0.01454673,  0.0144667 ], dtype=float32)]",[0.4439988848820363],True
+INEX_LD-20120312,ranking_utility_t100_d3_cv,In-tango,recordLabel,Universal_Music_Group,153,3,"[array([-0.05275665,  0.00316093,  0.07218137, ...,  0.09265153,
+        0.09214588, -0.0725595 ], dtype=float32)]",[0.5586331845328246],False
+INEX_LD-20120312,ranking_utility_t100_d3_cv,In-tango,writer,"Marco Soncini, Ingrid Alberini",159,4,"[array([-0.05275665,  0.00316093,  0.07218137, ...,  0.0424681 ,
+        0.0423071 ,  0.04425238], dtype=float32)]",[0.6569727626696263],False
+INEX_LD-20120312,ranking_utility_t100_d3_cv,In-tango,fromAlbum,Rendez-vous_(In-Grid_album),156,6,"[array([-0.05275665,  0.00316093,  0.07218137, ..., -0.05386301,
+       -0.0538627 , -0.07676471], dtype=float32)]",[0.5150081780806218],False
+INEX_LD-2012301,ranking_utility_t100_d3_cv,Niagara_Parkway,location,Niagara Falls,235,1,"[array([-0.02392166,  0.09366205,  0.02575747, ...,  0.12356928,
+        0.02642917,  0.00012965], dtype=float32)]",[0.49008494290262805],True
+INEX_LD-2012301,ranking_utility_t100_d3_cv,Niagara_Parkway,road,"Clifton_Hill,_Niagara_Falls",248,2,"[array([-0.02392166,  0.09366205,  0.02575747, ...,  0.05968984,
+        0.04747978,  0.04868388], dtype=float32)]",[0.5498245698466931],False
+INEX_LD-2012301,ranking_utility_t100_d3_cv,Niagara_Parkway,terminusB,Niagara-on-the-Lake,255,3,"[array([-0.02392166,  0.09366205,  0.02575747, ..., -0.05785296,
+       -0.06538399,  0.05825545], dtype=float32)]",[0.5771728404864703],False
+INEX_LD-2012301,ranking_utility_t100_d3_cv,Niagara_Parkway,notes,Tourist district for Niagara Falls,245,4,"[array([-0.02392166,  0.09366205,  0.02575747, ..., -0.00301427,
+        0.00276379, -0.12063077], dtype=float32)]",[0.5060020205631887],False
+INEX_LD-2012301,ranking_utility_t100_d3_cv,Niagara_Parkway,locationSpecial,Niagara-on-the-Lake,237,5,"[array([-0.02392166,  0.09366205,  0.02575747, ..., -0.05785296,
+       -0.06538399,  0.05825545], dtype=float32)]",[0.5652499985948239],False
+INEX_LD-2012315,ranking_rel_t100_d2_cv,Second_Philippine_Republic,capital,Baguio | Manila,258 | 259,1 | 4,"[array([ 0.01496969, -0.03940419, -0.03560652, ...,  0.04676184,
+       -0.0474043 , -0.07786324], dtype=float32), array([ 0.01496969, -0.03940419, -0.03560652, ...,  0.04201963,
+       -0.03987831, -0.03987826], dtype=float32)]","[0.43887692364603625, 0.4716892358914052]",True
+INEX_LD-2012315,ranking_rel_t100_d2_cv,Second_Philippine_Republic,dissolutionDate,1945-08-17,261,2,"[array([ 0.01496969, -0.03940419, -0.03560652, ..., -0.09978697,
+       -0.02648978,  0.02647889], dtype=float32)]",[0.601466738159958],False
+INEX_LD-2012315,ranking_rel_t100_d2_cv,Second_Philippine_Republic,anthem,Awit_sa_Paglikha_ng_Bagong_Pilipinas,256,3,"[array([ 0.01496969, -0.03940419, -0.03560652, ..., -0.04660667,
+       -0.04661642,  0.03201417], dtype=float32)]",[0.5827236888065969],False
+INEX_LD-2012315,ranking_rel_t100_d2_cv,Second_Philippine_Republic,continent,moved from Category:Asia to Southeast Asia,268,5,"[array([ 0.01496969, -0.03940419, -0.03560652, ..., -0.03230513,
+        0.03507024, -0.03505458], dtype=float32)]",[0.6883970317497884],False
+INEX_LD-2012315,ranking_rel_t100_d2_cv,Second_Philippine_Republic,titleLeader,President_of_the_Philippines,287,6,"[array([ 0.01496969, -0.03940419, -0.03560652, ...,  0.05691039,
+        0.05691039,  0.05691009], dtype=float32)]",[0.46893655183464633],True
+INEX_LD-2012318,ranking_imp_t100_d2_cv,Bride_of_the_Monster,starring,Bela_Lugosi | Tor_Johnson | Loretta_King_Hadler,302 | 304 | 303,1 | 2 | 3,"[array([-0.03216554,  0.00263805,  0.05989634, ..., -0.03199782,
+        0.03363233, -0.03888648], dtype=float32), array([-0.03216554,  0.00263805,  0.05989634, ..., -0.00438581,
+        0.00440966, -0.0241333 ], dtype=float32), array([-0.03216554,  0.00263805,  0.05989634, ...,  0.03163976,
+       -0.03155842, -0.0301729 ], dtype=float32)]","[0.5759940282508765, 0.6006838944807683, 0.5644764122620259]",False
+INEX_LD-2012318,ranking_imp_t100_d2_cv,Bride_of_the_Monster,editing,Warren_Adams,297,4,"[array([-0.03216554,  0.00263805,  0.05989634, ...,  0.08743154,
+       -0.02252714,  0.0224985 ], dtype=float32)]",[0.7000495162859594],False
+INEX_LD-2012318,ranking_imp_t100_d2_cv,Bride_of_the_Monster,producer,Ed_Wood,300,5,"[array([-0.03216554,  0.00263805,  0.05989634, ...,  0.03525306,
+        0.00944325, -0.00091321], dtype=float32)]",[0.5743025210753118],False
+INEX_LD-2012318,ranking_imp_t100_d2_cv,Bride_of_the_Monster,country,History_of_the_United_States_(1945–64),294,6,"[array([-0.03216554,  0.00263805,  0.05989634, ..., -0.04411302,
+        0.03510495,  0.04411453], dtype=float32)]",[0.457514998044077],True
+INEX_LD-2012318,ranking_imp_t100_d2_cv,Bride_of_the_Monster,cinematography,William_C._Thompson,293,7,"[array([-0.03216554,  0.00263805,  0.05989634, ..., -0.04860379,
+        0.05009547, -0.04807888], dtype=float32)]",[0.7521047559633885],False
+INEX_LD-2012319,ranking_rel_t100_d2_cv,Lives_of_Girls_and_Women,author,Alice_Munro,311,1,"[array([-0.04866656, -0.09773738,  0.01249409, ..., -0.04712225,
+       -0.11493795, -0.05480712], dtype=float32)]",[0.47863622429520236],True
+INEX_LD-2012319,ranking_rel_t100_d2_cv,Lives_of_Girls_and_Women,writer,book Alice Munro,335,2,"[array([-0.04866656, -0.09773738,  0.01249409, ...,  0.07636417,
+       -0.07629137, -0.03786566], dtype=float32)]",[0.660747226800028],False
+INEX_LD-2012319,ranking_rel_t100_d2_cv,Lives_of_Girls_and_Women,literaryGenre,Short_story_cycle,314,3,"[array([-0.04866656, -0.09773738,  0.01249409, ..., -0.10452033,
+        0.00516886, -0.05303392], dtype=float32)]",[0.6777367708340322],False
+INEX_LD-2012319,ranking_rel_t100_d2_cv,Lives_of_Girls_and_Women,music,Lawrence_Shragge,326,4,"[array([-0.04866656, -0.09773738,  0.01249409, ...,  0.05724059,
+       -0.09100111, -0.05576141], dtype=float32)]",[0.631192993845049],False
+INEX_LD-2012319,ranking_rel_t100_d2_cv,Lives_of_Girls_and_Women,starring,Tanya_Allen,331,5,"[array([-0.04866656, -0.09773738,  0.01249409, ...,  0.04821226,
+        0.04563499, -0.04823854], dtype=float32)]",[0.521143112803999],False
+INEX_LD-2012361,ranking_rel_t100_d2_cv,Yaza_Ne_Win,occupation,Actor | Yaza_Ne_Win__1 | Singing,481 | 483 | 482,1 | 4 | 5,"[array([-0.10548159, -0.05741246, -0.0230225 , ..., -0.03609075,
+       -0.08779521, -0.03627631], dtype=float32), array([-0.10548159, -0.05741246, -0.0230225 , ..., -0.07904144,
+       -0.04410711,  0.07972471], dtype=float32), array([-0.10548159, -0.05741246, -0.0230225 , ...,  0.03917187,
+        0.05885682,  0.03950914], dtype=float32)]","[0.4474895489469205, 0.4567843643084203, 0.4548050803199445]",True
+INEX_LD-2012361,ranking_rel_t100_d2_cv,Yaza_Ne_Win,shortDescription,Burmese actor,489,2,"[array([-0.10548159, -0.05741246, -0.0230225 , ..., -0.06215238,
+        0.04624831,  0.04611739], dtype=float32)]",[0.5116690029457246],False
+INEX_LD-2012361,ranking_rel_t100_d2_cv,Yaza_Ne_Win,parents,"Kawleikgyin Ne Win, Khin Marla",486,3,"[array([-0.10548159, -0.05741246, -0.0230225 , ...,  0.05006111,
+       -0.05017154,  0.05017111], dtype=float32)]",[0.5098924269035493],False
+INEX_LD-2012361,ranking_rel_t100_d2_cv,Yaza_Ne_Win,parent,Kawleikgyin_Ne_Win,484,6,"[array([-0.10548159, -0.05741246, -0.0230225 , ...,  0.06340982,
+        0.06340982, -0.03825794], dtype=float32)]",[0.5102763962999021],False
+INEX_LD-2012361,ranking_rel_t100_d2_cv,Yaza_Ne_Win,birthPlace,Yangon,479,7,"[array([-0.10548159, -0.05741246, -0.0230225 , ...,  0.00169537,
+        0.06669469,  0.09522665], dtype=float32)]",[0.5551571850732003],False
+INEX_LD-2012371,ranking_rel_t100_d2_cv,Parappanangadi,subdivisionType,Country | States_and_union_territories_of_India | List_of_districts_in,520 | 519 | 518,1 | 2 | 6,"[array([-0.0088011 ,  0.08124353, -0.07194258, ..., -0.0195801 ,
+        0.00153223, -0.01624247], dtype=float32), array([-0.0088011 ,  0.08124353, -0.07194258, ...,  0.04434989,
+       -0.04434985,  0.03287192], dtype=float32), array([-0.0088011 ,  0.08124353, -0.07194258, ...,  0.07320348,
+       -0.05383815,  0.05494094], dtype=float32)]","[0.5709129166856443, 0.5760335498556529, 0.5790737611308728]",False
+INEX_LD-2012371,ranking_rel_t100_d2_cv,Parappanangadi,unitPref,Metric,521,3,"[array([-0.0088011 ,  0.08124353, -0.07194258, ..., -0.0483936 ,
+       -0.0483936 ,  0.07018842], dtype=float32)]",[0.6094631631925737],False
+INEX_LD-2012371,ranking_rel_t100_d2_cv,Parappanangadi,populationDensityKm,auto,510,4,"[array([-0.0088011 ,  0.08124353, -0.07194258, ...,  0.04520779,
+        0.04535417,  0.04535698], dtype=float32)]",[0.5483037908628617],False
+INEX_LD-2012371,ranking_rel_t100_d2_cv,Parappanangadi,isPartOf,Kerala,495,5,"[array([-0.0088011 ,  0.08124353, -0.07194258, ...,  0.01451588,
+        0.105285  , -0.08840879], dtype=float32)]",[0.4868323472395574],True
+INEX_LD-2012371,ranking_rel_t100_d2_cv,Parappanangadi,governingBody,Parappanangadi Panchayat,503,7,"[array([-0.0088011 ,  0.08124353, -0.07194258, ..., -0.04798491,
+        0.04777411,  0.0477741 ], dtype=float32)]",[0.595457908238474],False
+INEX_XER-128,ranking_rel_t100_d2_cv,Ursula_Andress,title,Bond_girl,601,1,"[array([-0.01635352,  0.00839652, -0.08206223, ...,  0.04192928,
+        0.04192928, -0.04319626], dtype=float32)]",[0.557423707570139],False
+INEX_XER-128,ranking_rel_t100_d2_cv,Ursula_Andress,birthPlace,Ostermundigen | Switzerland,586 | 587,2 | 6,"[array([-0.01635352,  0.00839652, -0.08206223, ..., -0.0899933 ,
+       -0.02064505, -0.02059545], dtype=float32), array([-0.01635352,  0.00839652, -0.08206223, ...,  0.04155931,
+       -0.01659376, -0.03759644], dtype=float32)]","[0.5731066954389249, 0.5809385296955739]",False
+INEX_XER-128,ranking_rel_t100_d2_cv,Ursula_Andress,stateOfOrigin,British_people | Swiss_people,594 | 595,3 | 5,"[array([-0.01635352,  0.00839652, -0.08206223, ..., -0.07802035,
+       -0.01836781, -0.00353426], dtype=float32), array([-0.01635352,  0.00839652, -0.08206223, ...,  0.0636052 ,
+        0.01132261, -0.04938833], dtype=float32)]","[0.390202980960909, 0.41512532206923114]",True
+INEX_XER-128,ranking_rel_t100_d2_cv,Ursula_Andress,nationality,British_people,589,4,"[array([-0.01635352,  0.00839652, -0.08206223, ..., -0.07802035,
+       -0.01836781, -0.00353426], dtype=float32)]",[0.7161099133148824],False
+INEX_XER-128,ranking_rel_t100_d2_cv,Ursula_Andress,partner,Harry_Hamlin,592,7,"[array([-0.01635352,  0.00839652, -0.08206223, ...,  0.08507435,
+       -0.08507435, -0.08507435], dtype=float32)]",[0.5802309406057035],False
+INEX_XER-129,ranking_imp_t100_d2_cv,Dragon's_Egg,country,United States,616,1,"[array([ 0.01897066,  0.05319542, -0.00566706, ...,  0.0483507 ,
+       -0.05464979,  0.05841543], dtype=float32)]",[0.6051460136726533],False
+INEX_XER-129,ranking_imp_t100_d2_cv,Dragon's_Egg,author,Robert_L._Forward,604,2,"[array([ 0.01897066,  0.05319542, -0.00566706, ...,  0.04775741,
+        0.05145756,  0.04790577], dtype=float32)]",[0.4985691723480855],True
+INEX_XER-129,ranking_imp_t100_d2_cv,Dragon's_Egg,literaryGenre,List_of_science_fiction_novels,609,3,"[array([ 0.01897066,  0.05319542, -0.00566706, ..., -0.07206287,
+        0.00192997,  0.02389508], dtype=float32)]",[0.7242963132515584],False
+INEX_XER-129,ranking_imp_t100_d2_cv,Dragon's_Egg,publisher,Del_Rey_Books,613,4,"[array([ 0.01897066,  0.05319542, -0.00566706, ...,  0.04447578,
+       -0.04455015,  0.04573524], dtype=float32)]",[0.6257615801945363],False
+INEX_XER-129,ranking_imp_t100_d2_cv,Dragon's_Egg,isbn,0-345-28646-4,607,5,"[array([ 0.01897066,  0.05319542, -0.00566706, ..., -0.02123116,
+        0.05777459, -0.02162676], dtype=float32)]",[0.659844544257227],False
+INEX_XER-135,ranking_imp_t100_d2_cv,Yomiuri_Giants,homepage,http://bis.npb.or.jp/eng/teams/index_g.html,662,1,"[array([ 0.0096419 ,  0.09753959,  0.04901468, ..., -0.02946268,
+       -0.07851872,  0.02480138], dtype=float32)]",[0.6102007334187661],False
+INEX_XER-135,ranking_imp_t100_d2_cv,Yomiuri_Giants,manager,Tatsunori_Hara,654,2,"[array([ 0.0096419 ,  0.09753959,  0.04901468, ...,  0.05751522,
+        0.05751522, -0.05742729], dtype=float32)]",[0.5977370855465566],False
+INEX_XER-135,ranking_imp_t100_d2_cv,Yomiuri_Giants,owner,Yomiuri_Shimbun,655,3,"[array([ 0.0096419 ,  0.09753959,  0.04901468, ..., -0.03497282,
+        0.03497279, -0.03500198], dtype=float32)]",[0.46575681539923297],True
+INEX_XER-135,ranking_imp_t100_d2_cv,Yomiuri_Giants,title,Japan Professional Sports Grand Prize Winner,660,4,"[array([ 0.0096419 ,  0.09753959,  0.04901468, ...,  0.04392491,
+        0.07513294, -0.07416432], dtype=float32)]",[0.5659689209491049],False
+INEX_XER-135,ranking_imp_t100_d2_cv,Yomiuri_Giants,colors,"Black, Orange, White",645,5,"[array([ 0.0096419 ,  0.09753959,  0.04901468, ..., -0.04655401,
+       -0.0465733 ,  0.04655401], dtype=float32)]",[0.5012841639176046],False
+INEX_XER-81,ranking_utility_t100_d3_cv,Green_Street,language,English,741,1,"[array([ 0.0028957 , -0.06248872, -0.01925809, ...,  0.05384191,
+        0.06506959,  0.05126942], dtype=float32)]",[0.6355535951510106],False
+INEX_XER-81,ranking_utility_t100_d3_cv,Green_Street,country,United_States,725,2,"[array([ 0.0028957 , -0.06248872, -0.01925809, ...,  0.12700142,
+        0.00308283, -0.01819791], dtype=float32)]",[0.47192237200886356],True
+INEX_XER-81,ranking_utility_t100_d3_cv,Green_Street,homepage,http://www.greenstreethooligans.com/,750,3,"[array([ 0.0028957 , -0.06248872, -0.01925809, ...,  0.02596205,
+        0.03514053,  0.0351391 ], dtype=float32)]",[0.6505123493328725],False
+INEX_XER-81,ranking_utility_t100_d3_cv,Green_Street,starring,Elijah_Wood | Claire_Forlani,735 | 734,4 | 5,"[array([ 0.0028957 , -0.06248872, -0.01925809, ..., -0.05670849,
+        0.05670464, -0.04784008], dtype=float32), array([ 0.0028957 , -0.06248872, -0.01925809, ...,  0.04689632,
+       -0.04423794, -0.04426226], dtype=float32)]","[0.6072191563501989, 0.5711374026790296]",False
+INEX_XER-81,ranking_utility_t100_d3_cv,Green_Street,producer,Deborah_Del_Prete,731,6,"[array([ 0.0028957 , -0.06248872, -0.01925809, ..., -0.02754833,
+        0.07673771, -0.02760871], dtype=float32)]",[0.6228229296460782],False
+INEX_XER-88,ranking_rel_t100_d2_cv,Hans_Christian_Andersen,genre,Children's_literature | Travel_literature,760 | 761,1 | 2,"[array([ 0.0307526 , -0.1083378 , -0.02627151, ...,  0.05192666,
+        0.03857654, -0.05186976], dtype=float32), array([ 0.0307526 , -0.1083378 , -0.02627151, ..., -0.02581607,
+        0.02563473,  0.01918605], dtype=float32)]","[0.5706066177293693, 0.5484446487456595]",False
+INEX_XER-88,ranking_rel_t100_d2_cv,Hans_Christian_Andersen,influencedBy,Brothers_Grimm,762,3,"[array([ 0.0307526 , -0.1083378 , -0.02627151, ..., -0.0196376 ,
+       -0.13667293,  0.03045212], dtype=float32)]",[0.5602877386912738],False
+INEX_XER-88,ranking_rel_t100_d2_cv,Hans_Christian_Andersen,shortDescription,"Danish novelist, short story writer, fairy tales writer, and poet",778,4,"[array([ 0.0307526 , -0.1083378 , -0.02627151, ...,  0.04243259,
+        0.0853406 , -0.042309  ], dtype=float32)]",[0.5209608119979535],False
+INEX_XER-88,ranking_rel_t100_d2_cv,Hans_Christian_Andersen,birthPlace,Odense,754,5,"[array([ 0.0307526 , -0.1083378 , -0.02627151, ...,  0.09769828,
+        0.09769828, -0.09763333], dtype=float32)]",[0.5565552660331164],False
+INEX_XER-88,ranking_rel_t100_d2_cv,Hans_Christian_Andersen,occupation,Writer,775,6,"[array([ 0.0307526 , -0.1083378 , -0.02627151, ..., -0.0507107 ,
+        0.05521402,  0.0208509 ], dtype=float32)]",[0.49083894165903674],True
+INEX_XER-99,ranking_rel_t100_d2_cv,GiNaC,operatingSystem,Cross-platform,792,1,"[array([-0.02204772, -0.00754259,  0.0431578 , ...,  0.02514075,
+       -0.02716915, -0.02519562], dtype=float32)]",[0.555242117966715],False
+INEX_XER-99,ranking_rel_t100_d2_cv,GiNaC,genre,Mathematical_software,787,2,"[array([-0.02204772, -0.00754259,  0.0431578 , ..., -0.01248942,
+       -0.0196642 ,  0.01315158], dtype=float32)]",[0.589627266402546],False
+INEX_XER-99,ranking_rel_t100_d2_cv,GiNaC,developer,"Christian Bauer, Alexander Frink, Richard B. Kreckel, et al.",791,3,"[array([-0.02204772, -0.00754259,  0.0431578 , ..., -0.01859369,
+       -0.01859369, -0.01830566], dtype=float32)]",[0.7886851248398458],False
+INEX_XER-99,ranking_rel_t100_d2_cv,GiNaC,programmingLanguage,C++,790,4,"[array([-0.02204772, -0.00754259,  0.0431578 , ..., -0.05296001,
+       -0.05295967,  0.05193621], dtype=float32)]",[0.4051933554068242],True
+INEX_XER-99,ranking_rel_t100_d2_cv,GiNaC,homepage,http://www.ginac.de/,793,5,"[array([-0.02204772, -0.00754259,  0.0431578 , ..., -0.03899945,
+        0.05035213,  0.05020275], dtype=float32)]",[0.6533423406139051],False
+QALD2_te-100,ranking_rel_t100_d2_cv,A.G._Barr,product,Irn-Bru | Lemonade | Red_Kola | Cherryade | Ade_(drink_suffix),808 | 809 | 811 | 806 | 804,1 | 2 | 3 | 9 | 11,"[array([-0.00781796,  0.04559267, -0.10225927, ..., -0.07487899,
+        0.1152342 , -0.07039176], dtype=float32), array([-0.00781796,  0.04559267, -0.10225927, ...,  0.02337384,
+        0.00639359, -0.05443315], dtype=float32), array([-0.00781796,  0.04559267, -0.10225927, ..., -0.05158468,
+        0.00020271,  0.01722393], dtype=float32), array([-0.00781796,  0.04559267, -0.10225927, ..., -0.00514923,
+       -0.131582  , -0.00459276], dtype=float32), array([-0.00781796,  0.04559267, -0.10225927, ..., -0.06965694,
+        0.06135674, -0.02876467], dtype=float32)]","[0.4847716731086408, 0.48861067416817294, 0.48450020375401126, 0.49748760136515247, 0.466669422115389]",True
+QALD2_te-100,ranking_rel_t100_d2_cv,A.G._Barr,location,Scotland,799,10,"[array([-0.00781796,  0.04559267, -0.10225927, ...,  0.03617909,
+       -0.0367539 , -0.04012513], dtype=float32)]",[0.45119465562254535],True
+QALD2_te-100,ranking_rel_t100_d2_cv,A.G._Barr,keyPerson,Roger_White_(executive),796,12,"[array([-0.00781796,  0.04559267, -0.10225927, ...,  0.03592607,
+        0.07041208,  0.03592607], dtype=float32)]",[0.7231212225809728],False
+QALD2_te-100,ranking_rel_t100_d2_cv,A.G._Barr,products,Barr_Cola | Lipton | Shandy | American Cream Soda,823 | 828 | 831 | 833,4 | 5 | 6 | 7,"[array([-0.00781796,  0.04559267, -0.10225927, ...,  0.0749597 ,
+        0.00282039, -0.08131164], dtype=float32), array([-0.00781796,  0.04559267, -0.10225927, ..., -0.09430869,
+       -0.11417753,  0.06145351], dtype=float32), array([-0.00781796,  0.04559267, -0.10225927, ...,  0.0075038 ,
+       -0.06460094,  0.06466266], dtype=float32), array([-0.00781796,  0.04559267, -0.10225927, ..., -0.04895883,
+        0.04919256,  0.05000665], dtype=float32)]","[0.5799726327016984, 0.5951162655904924, 0.6049723480895196, 0.5763264433547889]",False
+QALD2_te-100,ranking_rel_t100_d2_cv,A.G._Barr,keyPeople,"Ronnie Hanna, Chairman",820,8,"[array([-0.00781796,  0.04559267, -0.10225927, ...,  0.04755471,
+        0.04762023,  0.04762022], dtype=float32)]",[0.7495881137505208],False
+QALD2_te-21,ranking_imp_t100_d2_cv,Ottawa,country,Canada,880,1,"[array([ 0.03285826,  0.03752676, -0.07851643, ..., -0.00606589,
+       -0.00028606, -0.039216  ], dtype=float32)]",[0.45736985328346835],True
+QALD2_te-21,ranking_imp_t100_d2_cv,Ottawa,establishedTitle,Merger_(politics),968,2,"[array([ 0.03285826,  0.03752676, -0.07851643, ...,  0.02737463,
+       -0.08079549,  0.02737463], dtype=float32)]",[0.6065607485428487],False
+QALD2_te-21,ranking_imp_t100_d2_cv,Ottawa,populationTotal,883391,896,3,"[array([ 0.03285826,  0.03752676, -0.07851643, ..., -0.02910228,
+       -0.07930706, -0.06106284], dtype=float32)]",[0.5824761358156835],False
+QALD2_te-21,ranking_imp_t100_d2_cv,Ottawa,homepage,http://www.ottawa.ca/,1181,4,"[array([ 0.03285826,  0.03752676, -0.07851643, ...,  0.02657443,
+        0.03077369,  0.03091174], dtype=float32)]",[0.6091891196623479],False
+QALD2_te-21,ranking_imp_t100_d2_cv,Ottawa,establishedDate,2001-01-01,967,5,"[array([ 0.03285826,  0.03752676, -0.07851643, ...,  0.02113695,
+       -0.02133572,  0.05444398], dtype=float32)]",[0.515076641465727],False
+QALD2_te-3,relin,Klaus_Wowereit,successor,Michael_Müller_(politician),1317,1,"[array([ 0.02398831,  0.02622688,  0.05924041, ...,  0.07627447,
+       -0.08723003,  0.07060613], dtype=float32)]",[0.5606221039846574],False
+QALD2_te-3,relin,Klaus_Wowereit,termPeriod,Klaus_Wowereit__1 | Klaus_Wowereit__2,1318 | 1319,2 | 3,"[array([ 0.02398831,  0.02622688,  0.05924041, ...,  0.04350417,
+        0.04320421, -0.11278211], dtype=float32), array([ 0.02398831,  0.02622688,  0.05924041, ..., -0.0598622 ,
+       -0.04716649, -0.03821662], dtype=float32)]","[0.6151394774273072, 0.604016747798029]",False
+QALD2_te-3,relin,Klaus_Wowereit,after,Michael_Müller_(politician),1320,4,"[array([ 0.02398831,  0.02622688,  0.05924041, ...,  0.07627447,
+       -0.08723003,  0.07060613], dtype=float32)]",[0.660335433210436],False
+QALD2_te-3,relin,Klaus_Wowereit,before,Eberhard_Diepgen,1321,5,"[array([ 0.02398831,  0.02622688,  0.05924041, ..., -0.05530236,
+        0.00922925, -0.07547201], dtype=float32)]",[0.4830894735708867],True
+QALD2_te-3,relin,Klaus_Wowereit,partner,Jörn Kubicki,1323,6,"[array([ 0.02398831,  0.02622688,  0.05924041, ...,  0.05643758,
+        0.03489683, -0.05541312], dtype=float32)]",[0.5999885615959798],False
+QALD2_te-41,ranking_imp_t100_d2_cv,Robert_Noyce,birthYear,1927,1453,1,"[array([-0.08156969,  0.01585822,  0.04034085, ..., -0.04491476,
+       -0.04461833, -0.06283403], dtype=float32)]",[0.5732883554950391],False
+QALD2_te-41,ranking_imp_t100_d2_cv,Robert_Noyce,birthPlace,"Iowa | Burlington,_Iowa",1452 | 1451,2 | 3,"[array([-0.08156969,  0.01585822,  0.04034085, ..., -0.04903108,
+       -0.03689187,  0.06194098], dtype=float32), array([-0.08156969,  0.01585822,  0.04034085, ..., -0.04863046,
+        0.05831464, -0.04925147], dtype=float32)]","[0.5812975321963464, 0.578241937334839]",False
+QALD2_te-41,ranking_imp_t100_d2_cv,Robert_Noyce,birthDate,1927-12-12,1450,4,"[array([-0.08156969,  0.01585822,  0.04034085, ..., -0.03110749,
+       -0.00391256,  0.00385952], dtype=float32)]",[0.5667047151431476],False
+QALD2_te-41,ranking_imp_t100_d2_cv,Robert_Noyce,deathDate,1990-06-03,1454,5,"[array([-0.08156969,  0.01585822,  0.04034085, ..., -0.02352728,
+       -0.0077582 ,  0.00526512], dtype=float32)]",[0.22682167264372455],True
+QALD2_te-41,ranking_imp_t100_d2_cv,Robert_Noyce,shortDescription,Co-founder of Fairchild Semiconductor and Intel,1471,6,"[array([-0.08156969,  0.01585822,  0.04034085, ..., -0.03593218,
+       -0.03593267, -0.03961946], dtype=float32)]",[0.5055842627838288],False
+QALD2_te-57,ranking_rel_t100_d2_cv,Stuart_Roosa,mission,Apollo_14,1899,1,"[array([ 0.05016682, -0.0442986 , -0.0119351 , ...,  0.16390093,
+        0.03973035, -0.03974348], dtype=float32)]",[0.5467871506765519],False
+QALD2_te-57,ranking_rel_t100_d2_cv,Stuart_Roosa,selection,List_of_astronauts_by_year_of_selection,1889,2,"[array([ 0.05016682, -0.0442986 , -0.0119351 , ...,  0.00941079,
+        0.06874576,  0.00696346], dtype=float32)]",[0.38500587316900836],True
+QALD2_te-57,ranking_rel_t100_d2_cv,Stuart_Roosa,timeInSpace,12961.0,1879,3,"[array([ 0.05016682, -0.0442986 , -0.0119351 , ..., -0.05584047,
+        0.05584047, -0.02731538], dtype=float32)]",[0.4676967677727376],True
+QALD2_te-57,ranking_rel_t100_d2_cv,Stuart_Roosa,shortDescription,American astronaut,1906,4,"[array([ 0.05016682, -0.0442986 , -0.0119351 , ...,  0.03456061,
+       -0.03444476, -0.02980888], dtype=float32)]",[0.4613627609863912],True
+QALD2_te-57,ranking_rel_t100_d2_cv,Stuart_Roosa,placeOfDeath,"Falls Church, Virginia, U.S.",1901,5,"[array([ 0.05016682, -0.0442986 , -0.0119351 , ..., -0.04334941,
+        0.03828409, -0.03861306], dtype=float32)]",[0.44392664405256854],True
+QALD2_te-81,ranking_rel_t100_d2_cv,Atop_an_Underwood:_Early_Stories_and_Other_Writings,publisher,Viking_Press,2015,1,"[array([-0.00918804, -0.03556235,  0.06317325, ...,  0.04383069,
+       -0.0438103 , -0.02629868], dtype=float32)]",[0.5834777192279731],False
+QALD2_te-81,ranking_rel_t100_d2_cv,Atop_an_Underwood:_Early_Stories_and_Other_Writings,author,Jack_Kerouac,2007,2,"[array([-0.00918804, -0.03556235,  0.06317325, ...,  0.04787712,
+        0.04735971,  0.04823566], dtype=float32)]",[0.46543493541628467],True
+QALD2_te-81,ranking_rel_t100_d2_cv,Atop_an_Underwood:_Early_Stories_and_Other_Writings,mediaType,Hardcover,2011,3,"[array([-0.00918804, -0.03556235,  0.06317325, ...,  0.07473983,
+       -0.03586117, -0.03565965], dtype=float32)]",[0.47448683204800235],True
+QALD2_te-81,ranking_rel_t100_d2_cv,Atop_an_Underwood:_Early_Stories_and_Other_Writings,language,English,2021,4,"[array([-0.00918804, -0.03556235,  0.06317325, ...,  0.05384191,
+        0.06506959,  0.05126942], dtype=float32)]",[0.5782931023344432],False
+QALD2_te-81,ranking_rel_t100_d2_cv,Atop_an_Underwood:_Early_Stories_and_Other_Writings,followedBy,Good_Blonde_&_Others,2018,5,"[array([-0.00918804, -0.03556235,  0.06317325, ..., -0.00515458,
+       -0.00231799,  0.0702478 ], dtype=float32)]",[0.554008447106186],False
+QALD2_te-97,ranking_imp_t100_d2_cv,Rembrandt,birthPlace,Netherlands | Dutch_Republic | Leiden,2054 | 2052 | 2053,1 | 2 | 3,"[array([-0.02290778,  0.06349738, -0.09714359, ..., -0.06680615,
+        0.10515086, -0.07054196], dtype=float32), array([-0.02290778,  0.06349738, -0.09714359, ..., -0.07380259,
+        0.01129548,  0.07318362], dtype=float32), array([-0.02290778,  0.06349738, -0.09714359, ..., -0.04400786,
+        0.04455233, -0.04476845], dtype=float32)]","[0.6048252177491819, 0.5557489511624013, 0.5964887929216062]",False
+QALD2_te-97,ranking_imp_t100_d2_cv,Rembrandt,placeOfBirth,"Leiden, Netherlands",2067,4,"[array([-0.02290778,  0.06349738, -0.09714359, ..., -0.02437615,
+        0.03941453, -0.04074144], dtype=float32)]",[0.6835971665635739],False
+QALD2_te-97,ranking_imp_t100_d2_cv,Rembrandt,shortDescription,Painter,2069,5,"[array([-0.02290778,  0.06349738, -0.09714359, ...,  0.04246671,
+        0.0070101 ,  0.00700981], dtype=float32)]",[0.4927982655420934],True
+QALD2_te-97,ranking_imp_t100_d2_cv,Rembrandt,birthYear,1606,2055,6,"[array([-0.02290778,  0.06349738, -0.09714359, ...,  0.065919  ,
+       -0.06850551, -0.06846958], dtype=float32)]",[0.5903259688124095],False
+QALD2_te-97,ranking_imp_t100_d2_cv,Rembrandt,deathDate,1669-10-04,2056,7,"[array([-0.02290778,  0.06349738, -0.09714359, ..., -0.02367781,
+       -0.08607431, -0.08791973], dtype=float32)]",[0.2612138209000264],True
+QALD2_tr-58,ranking_rel_t100_d2_cv,Hal_Roach,shortDescription,Film producer,2650,1,"[array([-0.07654745,  0.0411375 , -0.00789706, ..., -0.02446504,
+       -0.09886546,  0.0969856 ], dtype=float32)]",[0.4875475135698949],True
+QALD2_tr-58,ranking_rel_t100_d2_cv,Hal_Roach,occupation,Hal_Roach__1,2636,2,"[array([-0.07654745,  0.0411375 , -0.00789706, ..., -0.00654789,
+        0.09629013,  0.0040125 ], dtype=float32)]",[0.45618357184082614],True
+QALD2_tr-58,ranking_rel_t100_d2_cv,Hal_Roach,restingPlace,"Woodlawn_Cemetery_(Elmira,_New_York)",2637,3,"[array([-0.07654745,  0.0411375 , -0.00789706, ..., -0.04468008,
+        0.02592171, -0.04468257], dtype=float32)]",[0.5541609698042308],False
+QALD2_tr-58,ranking_rel_t100_d2_cv,Hal_Roach,spouse,Marguerite_Nichols,2638,4,"[array([-0.07654745,  0.0411375 , -0.00789706, ..., -0.03931271,
+       -0.0361367 ,  0.03612943], dtype=float32)]",[0.5315969982251559],False
+QALD2_tr-58,ranking_rel_t100_d2_cv,Hal_Roach,child,"Hal_Roach,_Jr.",2631,5,"[array([-0.07654745,  0.0411375 , -0.00789706, ...,  0.02781324,
+       -0.08672032,  0.01921924], dtype=float32)]",[0.39027937921434985],True
+QALD2_tr-59,ranking_rel_t100_d2_cv,Jimmy_Liao,website,http://www.jimmyspa.com/,2665,1,"[array([ 0.01106479, -0.01294558,  0.02656505, ...,  0.04993444,
+        0.04569272, -0.03533748], dtype=float32)]",[0.611662704969946],False
+QALD2_tr-59,ranking_rel_t100_d2_cv,Jimmy_Liao,homepage,http://www.jimmyspa.com/,2666,2,"[array([ 0.01106479, -0.01294558,  0.02656505, ...,  0.04993444,
+        0.04569272, -0.03533748], dtype=float32)]",[0.6174094979718362],False
+QALD2_tr-59,ranking_rel_t100_d2_cv,Jimmy_Liao,birthPlace,"Yilan_County,_Taiwan",2657,3,"[array([ 0.01106479, -0.01294558,  0.02656505, ...,  0.02392268,
+       -0.11205869,  0.01962867], dtype=float32)]",[0.49310351582914935],True
+QALD2_tr-59,ranking_rel_t100_d2_cv,Jimmy_Liao,area,Writer,2655,4,"[array([ 0.01106479, -0.01294558,  0.02656505, ..., -0.0507107 ,
+        0.05521402,  0.0208509 ], dtype=float32)]",[0.5427141287431155],False
+QALD2_tr-59,ranking_rel_t100_d2_cv,Jimmy_Liao,nationality,Taiwanese,2660,5,"[array([ 0.01106479, -0.01294558,  0.02656505, ...,  0.04491858,
+        0.06957372,  0.04142131], dtype=float32)]",[0.5906835724666749],False
+QALD2_tr-64,ranking_rel_t100_d2_cv,Yahoo!_Mail,contentLicense,Proprietary_software,2671,1,"[array([-0.07753717,  0.03125088, -0.0464218 , ..., -0.05594354,
+       -0.05587805,  0.05594354], dtype=float32)]",[0.4563799169912969],True
+QALD2_tr-64,ranking_rel_t100_d2_cv,Yahoo!_Mail,author,Yahoo!,2667,2,"[array([-0.07753717,  0.03125088, -0.0464218 , ..., -0.01782001,
+       -0.01461127, -0.10130973], dtype=float32)]",[0.4871817496672307],True
+QALD2_tr-64,ranking_rel_t100_d2_cv,Yahoo!_Mail,currentStatus,Online,2672,3,"[array([-0.07753717,  0.03125088, -0.0464218 , ...,  0.0454085 ,
+       -0.04548831, -0.04541169], dtype=float32)]",[0.5781783280029927],False
+QALD2_tr-64,ranking_rel_t100_d2_cv,Yahoo!_Mail,owner,Yahoo!,2669,4,"[array([-0.07753717,  0.03125088, -0.0464218 , ..., -0.01782001,
+       -0.01461127, -0.10130973], dtype=float32)]",[0.6545134750261937],False
+QALD2_tr-64,ranking_rel_t100_d2_cv,Yahoo!_Mail,registration,Required,2674,5,"[array([-0.07753717,  0.03125088, -0.0464218 , ..., -0.06292585,
+       -0.06304426, -0.06291568], dtype=float32)]",[0.6953595993176137],False
+QALD2_tr-86,ranking_imp_t100_d2_cv,Angela_Merkel,birthPlace,Hamburg | West_Germany,2793 | 2794,1 | 3,"[array([ 0.0492966 ,  0.0304811 , -0.00193864, ...,  0.03297255,
+       -0.08046708,  0.08135641], dtype=float32), array([ 0.0492966 ,  0.0304811 , -0.00193864, ..., -0.08035717,
+        0.00901386,  0.05331207], dtype=float32)]","[0.6032173601046239, 0.5382947982355987]",False
+QALD2_tr-86,ranking_imp_t100_d2_cv,Angela_Merkel,birthYear,1954,2795,2,"[array([ 0.0492966 ,  0.0304811 , -0.00193864, ...,  0.02655476,
+       -0.03630498, -0.03333621], dtype=float32)]",[0.5882496428743039],False
+QALD2_tr-86,ranking_imp_t100_d2_cv,Angela_Merkel,birthDate,1954-07-17,2792,4,"[array([ 0.0492966 ,  0.0304811 , -0.00193864, ...,  0.05838888,
+       -0.01058366, -0.00258763], dtype=float32)]",[0.5290547502294217],False
+QALD2_tr-86,ranking_imp_t100_d2_cv,Angela_Merkel,placeOfBirth,"Hamburg, Germany",2825,5,"[array([ 0.0492966 ,  0.0304811 , -0.00193864, ...,  0.04101236,
+       -0.05535794,  0.05539683], dtype=float32)]",[0.6458844658985768],False
+QALD2_tr-86,ranking_imp_t100_d2_cv,Angela_Merkel,shortDescription,German politician,2826,6,"[array([ 0.0492966 ,  0.0304811 , -0.00193864, ...,  0.00622646,
+        0.03947572, -0.02518474], dtype=float32)]",[0.4929692116633092],True
+SemSearch_ES-100,ranking_imp_t100_d2_cv,YMCA,homepage,http://www.ymca.int/,2861,1,"[array([ 0.0470343 ,  0.0146871 ,  0.01471047, ..., -0.10099182,
+       -0.01729251, -0.03671182], dtype=float32)]",[0.6190371778860723],False
+SemSearch_ES-100,ranking_imp_t100_d2_cv,YMCA,foundedPlace,London,2854,2,"[array([ 0.0470343 ,  0.0146871 ,  0.01471047, ..., -0.01325006,
+       -0.04902703,  0.08437993], dtype=float32)]",[0.6312064793959294],False
+SemSearch_ES-100,ranking_imp_t100_d2_cv,YMCA,headquarter,Switzerland | Geneva,2851 | 2850,3 | 5,"[array([ 0.0470343 ,  0.0146871 ,  0.01471047, ...,  0.04155931,
+       -0.01659376, -0.03759644], dtype=float32), array([ 0.0470343 ,  0.0146871 ,  0.01471047, ..., -0.03626404,
+        0.00059133, -0.0433864 ], dtype=float32)]","[0.5426668827489053, 0.5571926008045708]",False
+SemSearch_ES-100,ranking_imp_t100_d2_cv,YMCA,website,http://www.ymca.int/,2860,4,"[array([ 0.0470343 ,  0.0146871 ,  0.01471047, ..., -0.10099182,
+       -0.01729251, -0.03671182], dtype=float32)]",[0.6132903886094724],False
+SemSearch_ES-100,ranking_imp_t100_d2_cv,YMCA,founder,George_Williams_(YMCA),2856,6,"[array([ 0.0470343 ,  0.0146871 ,  0.01471047, ..., -0.10731208,
+        0.02157544,  0.10270552], dtype=float32)]",[0.414896470035616],True
+SemSearch_ES-112,relin,Expresso_Bongo,book,"Julian More, Wolf Mankowitz",2909,1,"[array([ 0.06963822, -0.00628948,  0.00374957, ..., -0.0477994 ,
+       -0.04779948, -0.04815632], dtype=float32)]",[0.6725782570496236],False
+SemSearch_ES-112,relin,Expresso_Bongo,author,Julian_More,2903,2,"[array([ 0.06963822, -0.00628948,  0.00374957, ...,  0.00457371,
+        0.07899427,  0.07420589], dtype=float32)]",[0.46593926521689044],True
+SemSearch_ES-112,relin,Expresso_Bongo,lyrics,Julian_More | Monty_Norman,2905 | 2906,3 | 4,"[array([ 0.06963822, -0.00628948,  0.00374957, ...,  0.00457371,
+        0.07899427,  0.07420589], dtype=float32), array([ 0.06963822, -0.00628948,  0.00374957, ..., -0.0043306 ,
+        0.01937314,  0.03709201], dtype=float32)]","[0.4131790814057027, 0.41365290852934467]",True
+SemSearch_ES-112,relin,Expresso_Bongo,starring,Gilbert_Harding,2924,5,"[array([ 0.06963822, -0.00628948,  0.00374957, ..., -0.05722711,
+        0.03735473, -0.03948179], dtype=float32)]",[0.47869072529226886],True
+SemSearch_ES-112,relin,Expresso_Bongo,writer,Julian More,2930,6,"[array([ 0.06963822, -0.00628948,  0.00374957, ..., -0.07582615,
+        0.04146601,  0.04146598], dtype=float32)]",[0.7009815988197957],False
+SemSearch_ES-124,ranking_rel_t100_d2_cv,Motorola_Rokr,manufacturer,Motorola,2938,1,"[array([ 0.02083927, -0.04524108,  0.08924776, ...,  0.04237022,
+       -0.07171567,  0.03418102], dtype=float32)]",[0.5825636112198268],False
+SemSearch_ES-124,ranking_rel_t100_d2_cv,Motorola_Rokr,connectivity,Bluetooth,2966,2,"[array([ 0.02083927, -0.04524108,  0.08924776, ...,  0.05547607,
+       -0.03294614, -0.05547555], dtype=float32)]",[0.5254481439545785],False
+SemSearch_ES-124,ranking_rel_t100_d2_cv,Motorola_Rokr,predecessor,Motorola_Rizr_Z3,3005,3,"[array([ 0.02083927, -0.04524108,  0.08924776, ..., -0.02049501,
+        0.01624301, -0.00021906], dtype=float32)]",[0.4927962538853322],True
+SemSearch_ES-124,ranking_rel_t100_d2_cv,Motorola_Rokr,series,Motorola Rokr,3032,4,"[array([ 0.02083927, -0.04524108,  0.08924776, ..., -0.03090414,
+        0.03090414,  0.03516175], dtype=float32)]",[0.5459708501651918],False
+SemSearch_ES-124,ranking_rel_t100_d2_cv,Motorola_Rokr,successor,Motorola_Rizr_Z8,3042,5,"[array([ 0.02083927, -0.04524108,  0.08924776, ..., -0.01311615,
+        0.01303351, -0.01303396], dtype=float32)]",[0.6153621752813493],False
+SemSearch_ES-130,ranking_utility_t100_d3_cv,Devon_and_Cornwall_Police,preceding,Plymouth City Police,3068,1,"[array([ 0.0301804 , -0.0207993 , -0.0394685 , ..., -0.04070345,
+       -0.04110549, -0.02548711], dtype=float32)]",[0.5993099962428247],False
+SemSearch_ES-130,ranking_utility_t100_d3_cv,Devon_and_Cornwall_Police,stationtype,Police_station,3072,2,"[array([ 0.0301804 , -0.0207993 , -0.0394685 , ...,  0.07971501,
+        0.048548  , -0.00891549], dtype=float32)]",[0.4498945665612851],True
+SemSearch_ES-130,ranking_utility_t100_d3_cv,Devon_and_Cornwall_Police,subdivtype,Police area,3074,3,"[array([ 0.0301804 , -0.0207993 , -0.0394685 , ...,  0.03757643,
+       -0.03757587,  0.03757587], dtype=float32)]",[0.5489531350389157],False
+SemSearch_ES-130,ranking_utility_t100_d3_cv,Devon_and_Cornwall_Police,homepage,http://www.devon-cornwall.police.uk/,3083,4,"[array([ 0.0301804 , -0.0207993 , -0.0394685 , ..., -0.06774092,
+       -0.02834982, -0.02258597], dtype=float32)]",[0.6100847949340974],False
+SemSearch_ES-130,ranking_utility_t100_d3_cv,Devon_and_Cornwall_Police,police,yes,3065,5,"[array([ 0.0301804 , -0.0207993 , -0.0394685 , ...,  0.00449516,
+       -0.13157816,  0.07286599], dtype=float32)]",[0.602270517970625],False
+SemSearch_ES-132,ranking_imp_t100_d2_cv,Sealy_Corporation,locationCity,"Trinity,_North_Carolina",3086,1,"[array([-0.08875729, -0.02017878, -0.0148355 , ..., -0.03507208,
+        0.03365333, -0.03507208], dtype=float32)]",[0.6642233175292646],False
+SemSearch_ES-132,ranking_imp_t100_d2_cv,Sealy_Corporation,homepage,http://www.sealy.com/,3098,2,"[array([-0.08875729, -0.02017878, -0.0148355 , ...,  0.02832172,
+        0.01142792,  0.011377  ], dtype=float32)]",[0.6063047950223123],False
+SemSearch_ES-132,ranking_imp_t100_d2_cv,Sealy_Corporation,locationCountry,United_States,3087,3,"[array([-0.08875729, -0.02017878, -0.0148355 , ...,  0.12700142,
+        0.00308283, -0.01819791], dtype=float32)]",[0.34772894951254474],True
+SemSearch_ES-132,ranking_imp_t100_d2_cv,Sealy_Corporation,industry,Furnishings,3093,4,"[array([-0.08875729, -0.02017878, -0.0148355 , ...,  0.02623348,
+       -0.05504722, -0.02649384], dtype=float32)]",[0.46930589201599704],True
+SemSearch_ES-132,ranking_imp_t100_d2_cv,Sealy_Corporation,keyPeople,"Larry Rogers, President and Chief Executive Officer",3094,5,"[array([-0.08875729, -0.02017878, -0.0148355 , ..., -0.07621424,
+       -0.0761938 , -0.01413625], dtype=float32)]",[0.7246369835987722],False
+SemSearch_ES-137,ranking_rel_t100_d2_cv,Steak_frites,ingredient,Steak | Potato,3102 | 3101,1 | 6,"[array([-0.04343489, -0.0023403 ,  0.02159217, ...,  0.03044955,
+        0.03037232, -0.03044997], dtype=float32), array([-0.04343489, -0.0023403 ,  0.02159217, ..., -0.0302658 ,
+        0.03026812, -0.03026558], dtype=float32)]","[0.7552781221523915, 0.7342118439331685]",False
+SemSearch_ES-137,ranking_rel_t100_d2_cv,Steak_frites,mainIngredient,"Steak, Potatoes, various sauces",3106,2,"[array([-0.04343489, -0.0023403 ,  0.02159217, ...,  0.0493535 ,
+       -0.04930347, -0.04930333], dtype=float32)]",[0.7612498966112767],False
+SemSearch_ES-137,ranking_rel_t100_d2_cv,Steak_frites,ingredientName,"Steak,Potatoes, various sauces",3103,3,"[array([-0.04343489, -0.0023403 ,  0.02159217, ..., -0.06896886,
+       -0.07385993,  0.01704721], dtype=float32)]",[0.5228198510661756],False
+SemSearch_ES-137,ranking_rel_t100_d2_cv,Steak_frites,country,France | Belgium,3100 | 3099,4 | 5,"[array([-0.04343489, -0.0023403 ,  0.02159217, ..., -0.03845124,
+        0.06661625, -0.04545509], dtype=float32), array([-0.04343489, -0.0023403 ,  0.02159217, ...,  0.03575155,
+        0.03175714,  0.03171993], dtype=float32)]","[0.46564396890551196, 0.45325753512531863]",True
+SemSearch_ES-137,ranking_rel_t100_d2_cv,Steak_frites,course,Main_course,3105,7,"[array([-0.04343489, -0.0023403 ,  0.02159217, ...,  0.04605796,
+       -0.04605538, -0.04605557], dtype=float32)]",[0.4465234619632398],True
+SemSearch_ES-19,relin,Carl_Lewis,children,Bakim K. Lewis,3201,1,"[array([-0.04367331, -0.00988491,  0.03030189, ...,  0.04540782,
+        0.0454038 , -0.04189461], dtype=float32)]",[0.3842663136377965],True
+SemSearch_ES-19,relin,Carl_Lewis,nicknames,Carl Lewis,3207,2,"[array([-0.04367331, -0.00988491,  0.03030189, ..., -0.03718444,
+        0.03718444,  0.03718444], dtype=float32)]",[0.5491570797815953],False
+SemSearch_ES-19,relin,Carl_Lewis,homepage,http://www.carllewis.com/,3211,3,"[array([-0.04367331, -0.00988491,  0.03030189, ...,  0.02346598,
+       -0.02346682,  0.01775678], dtype=float32)]",[0.5470644817754661],False
+SemSearch_ES-19,relin,Carl_Lewis,club,Santa Monica Track Club,3202,4,"[array([-0.04367331, -0.00988491,  0.03030189, ...,  0.0593429 ,
+        0.04431821, -0.0593429 ], dtype=float32)]",[0.5698263016596471],False
+SemSearch_ES-19,relin,Carl_Lewis,collegeteam,Houston_Cougars,3203,5,"[array([-0.04367331, -0.00988491,  0.03030189, ..., -0.05420702,
+       -0.0542073 , -0.02685492], dtype=float32)]",[0.4373984676852857],True
+SemSearch_ES-2,ranking_imp_t100_d2_cv,B._F._Skinner,birthPlace,"Susquehanna_Depot,_Pennsylvania",3216,1,"[array([ 0.08589779, -0.02736087, -0.10138272, ..., -0.04744655,
+       -0.04780469,  0.04784244], dtype=float32)]",[0.5688653397440945],False
+SemSearch_ES-2,ranking_imp_t100_d2_cv,B._F._Skinner,birthDate,1904-03-20,3215,2,"[array([ 0.08589779, -0.02736087, -0.10138272, ...,  0.04673593,
+       -0.06205627,  0.0457817 ], dtype=float32)]",[0.5178284202769433],False
+SemSearch_ES-2,ranking_imp_t100_d2_cv,B._F._Skinner,deathDate,1990-08-18,3217,3,"[array([ 0.08589779, -0.02736087, -0.10138272, ...,  0.06366654,
+        0.04068741,  0.04068752], dtype=float32)]",[0.1739333388462697],True
+SemSearch_ES-2,ranking_imp_t100_d2_cv,B._F._Skinner,deathPlace,"Cambridge,_Massachusetts",3218,4,"[array([ 0.08589779, -0.02736087, -0.10138272, ..., -0.06031726,
+       -0.05874926, -0.06121469], dtype=float32)]",[0.5601644986376201],False
+SemSearch_ES-2,ranking_imp_t100_d2_cv,B._F._Skinner,field,Linguistics,3219,5,"[array([ 0.08589779, -0.02736087, -0.10138272, ...,  0.00493232,
+        0.0418224 , -0.1023222 ], dtype=float32)]",[0.639439467813078],False
+SemSearch_ES-20,ranking_imp_t100_d2_cv,South_Carolina,country,United_States,3256,1,"[array([ 0.01433343,  0.0991155 , -0.04196438, ...,  0.12700142,
+        0.00308283, -0.01819791], dtype=float32)]",[0.4289253768578206],True
+SemSearch_ES-20,ranking_imp_t100_d2_cv,South_Carolina,homepage,http://www.sc.gov,3379,2,"[array([ 0.01433343,  0.0991155 , -0.04196438, ...,  0.04420175,
+       -0.04423256, -0.04045339], dtype=float32)]",[0.6315385145202314],False
+SemSearch_ES-20,ranking_imp_t100_d2_cv,South_Carolina,timezone,Eastern_Time_Zone,3365,3,"[array([ 1.4333427e-02,  9.9115498e-02, -4.1964378e-02, ...,
+       -2.6206360e-05, -3.0511376e-02, -4.9791515e-02], dtype=float32)]",[0.5861037676289712],False
+SemSearch_ES-20,ranking_imp_t100_d2_cv,South_Carolina,bird,Wild_turkey,3266,4,"[array([ 0.01433343,  0.0991155 , -0.04196438, ..., -0.04528297,
+        0.04498296, -0.04527288], dtype=float32)]",[0.7333929655209218],False
+SemSearch_ES-20,ranking_imp_t100_d2_cv,South_Carolina,tree,Sabal_palmetto,3371,5,"[array([ 0.01433343,  0.0991155 , -0.04196438, ..., -0.04371569,
+       -0.05678878, -0.05678874], dtype=float32)]",[0.6793763157978688],False
+SemSearch_ES-27,relin,Earl_of_Carnarvon,blazon,The coat of arms of the Earls of Carnarvon,3397,1,"[array([ 0.04885139,  0.05515064,  0.03714142, ...,  0.05521588,
+       -0.05521588, -0.05521588], dtype=float32)]",[0.19924516650587665],True
+SemSearch_ES-27,relin,Earl_of_Carnarvon,creationDate,1793,3398,2,"[array([ 0.04885139,  0.05515064,  0.03714142, ...,  0.04946049,
+       -0.04946049, -0.04946049], dtype=float32)]",[0.6799148810163175],False
+SemSearch_ES-27,relin,Earl_of_Carnarvon,familySeat,Highclere_Castle,3399,3,"[array([ 0.04885139,  0.05515064,  0.03714142, ...,  0.06523496,
+       -0.04298666, -0.06523426], dtype=float32)]",[0.5899375048533116],False
+SemSearch_ES-27,relin,Earl_of_Carnarvon,firstHolder,"Robert_Dormer,_1st_Earl_of_Carnarvon",3400,4,"[array([ 0.04885139,  0.05515064,  0.03714142, ...,  0.05119014,
+        0.05119014, -0.04695647], dtype=float32)]",[0.4957838323965703],True
+SemSearch_ES-27,relin,Earl_of_Carnarvon,heirApparent,George Kenneth Oliver Molyneux Herbert,3401,5,"[array([ 0.04885139,  0.05515064,  0.03714142, ...,  0.05672528,
+        0.02102833, -0.05672528], dtype=float32)]",[0.5484950211897527],False
+SemSearch_ES-30,relin,E-Loan,parentCompany,"Popular,_Inc.",3412,1,"[array([-0.01352141, -0.0352046 ,  0.00392413, ...,  0.06533927,
+       -0.00104657,  0.04507536], dtype=float32)]",[0.4778121006742154],True
+SemSearch_ES-30,relin,E-Loan,companySlogan,Radically Simple,3413,2,"[array([-0.01352141, -0.0352046 ,  0.00392413, ..., -0.03146021,
+        0.07573741,  0.02962122], dtype=float32)]",[0.641739618505541],False
+SemSearch_ES-30,relin,E-Loan,founder,Janina Pawlowski and Chris Larsen,3415,3,"[array([-0.01352141, -0.0352046 ,  0.00392413, ..., -0.01182187,
+       -0.02987137,  0.00988011], dtype=float32)]",[0.4384711724773084],True
+SemSearch_ES-30,relin,E-Loan,homepage,http://www.eloan.com/,3416,4,"[array([-0.01352141, -0.0352046 ,  0.00392413, ...,  0.09532382,
+       -0.09696752, -0.05413029], dtype=float32)]",[0.513930753345791],False
+SemSearch_ES-30,relin,E-Loan,keyPeople,"Mark Lefanowicz, president",3417,5,"[array([-0.01352141, -0.0352046 ,  0.00392413, ...,  0.04514692,
+        0.04888054, -0.04485862], dtype=float32)]",[0.7727257129803334],False
+SemSearch_ES-40,ranking_rel_t100_d2_cv,Thomas_Clayton,successor,John_M._Clayton | Louis_McLane,3444 | 3445,1 | 7,"[array([-0.0154456 , -0.02958789,  0.01558155, ..., -0.03733611,
+        0.09972863,  0.01464132], dtype=float32), array([-0.0154456 , -0.02958789,  0.01558155, ..., -0.08615352,
+        0.08836249, -0.00518914], dtype=float32)]","[0.5309892785802518, 0.5264039826646482]",False
+SemSearch_ES-40,ranking_rel_t100_d2_cv,Thomas_Clayton,birthPlace,Maryland,3425,2,"[array([-0.0154456 , -0.02958789,  0.01558155, ...,  0.07312558,
+       -0.04541369, -0.05923427], dtype=float32)]",[0.5438859411582385],False
+SemSearch_ES-40,ranking_rel_t100_d2_cv,Thomas_Clayton,termPeriod,Thomas_Clayton__1 | Thomas_Clayton__2 | Thomas_Clayton__3,3447 | 3448 | 3449,3 | 4 | 5,"[array([-0.0154456 , -0.02958789,  0.01558155, ...,  0.02733536,
+       -0.04675023, -0.04675023], dtype=float32), array([-0.0154456 , -0.02958789,  0.01558155, ..., -0.04338749,
+        0.04264806, -0.02834756], dtype=float32), array([-0.0154456 , -0.02958789,  0.01558155, ...,  0.04794214,
+       -0.04611411, -0.046117  ], dtype=float32)]","[0.5784680531427299, 0.5698987604185973, 0.5868511577203904]",False
+SemSearch_ES-40,ranking_rel_t100_d2_cv,Thomas_Clayton,before,John_M._Clayton,3454,6,"[array([-0.0154456 , -0.02958789,  0.01558155, ..., -0.03733611,
+        0.09972863,  0.01464132], dtype=float32)]",[0.44325235905796634],True
+SemSearch_ES-40,ranking_rel_t100_d2_cv,Thomas_Clayton,office,fromDelaware,3433,8,"[array([-0.0154456 , -0.02958789,  0.01558155, ...,  0.03530357,
+       -0.07829619, -0.02219661], dtype=float32)]",[0.8862048504009877],False
+SemSearch_ES-66,ranking_rel_t100_d2_cv,TOPS_Club,founder,Esther S. Manz,3585,1,"[array([-0.13748722, -0.04101921, -0.03592053, ...,  0.04600942,
+       -0.07300995, -0.04859462], dtype=float32)]",[0.46230931254774676],True
+SemSearch_ES-66,ranking_rel_t100_d2_cv,TOPS_Club,areaServed,"Worldwide, but primarily United States and Canada",3583,2,"[array([-0.13748722, -0.04101921, -0.03592053, ...,  0.04365809,
+        0.04906257,  0.04365964], dtype=float32)]",[0.4709176537647878],True
+SemSearch_ES-66,ranking_rel_t100_d2_cv,TOPS_Club,keyPeople,"Barbara Cady, President",3587,3,"[array([-0.13748722, -0.04101921, -0.03592053, ...,  0.0432031 ,
+       -0.04365096, -0.0301731 ], dtype=float32)]",[0.7547907647743856],False
+SemSearch_ES-66,ranking_rel_t100_d2_cv,TOPS_Club,location,Milwaukee,3582,4,"[array([-0.13748722, -0.04101921, -0.03592053, ...,  0.03270696,
+       -0.032519  , -0.03041363], dtype=float32)]",[0.4421923798576032],True
+SemSearch_ES-66,ranking_rel_t100_d2_cv,TOPS_Club,foundedDate,1948,3584,5,"[array([-0.13748722, -0.04101921, -0.03592053, ...,  0.0113783 ,
+       -0.01137829, -0.11657142], dtype=float32)]",[0.6709680226698552],False
+SemSearch_ES-70,ranking_rel_t100_d2_cv,Virgin_Radio_Italia,sisterStation,Radio_105_Network | Radio_Monte_Carlo,3600 | 3601,1 | 2,"[array([ 0.00463662, -0.01660204, -0.03051065, ..., -0.05053621,
+       -0.0602646 , -0.04989815], dtype=float32), array([ 0.00463662, -0.01660204, -0.03051065, ...,  0.06570597,
+        0.04285471, -0.04039387], dtype=float32)]","[0.6446937737122213, 0.6602005628004705]",False
+SemSearch_ES-70,ranking_rel_t100_d2_cv,Virgin_Radio_Italia,broadcastArea,Internet_radio | Digital_Audio_Broadcasting,3594 | 3592,3 | 4,"[array([ 0.00463662, -0.01660204, -0.03051065, ...,  0.04615104,
+       -0.02933435,  0.04615104], dtype=float32), array([ 0.00463662, -0.01660204, -0.03051065, ...,  0.02405121,
+       -0.0011649 , -0.07185808], dtype=float32)]","[0.45467777224928485, 0.49359785440117465]",True
+SemSearch_ES-70,ranking_rel_t100_d2_cv,Virgin_Radio_Italia,webcast,http://www.virginradioitaly.it/top/webradio/player?streamRadio=VirginR,3604,5,"[array([ 0.00463662, -0.01660204, -0.03051065, ..., -0.0260411 ,
+       -0.02604039, -0.02604118], dtype=float32)]",[0.5540498630210792],False
+SemSearch_ES-70,ranking_rel_t100_d2_cv,Virgin_Radio_Italia,frequency,SKY Italia Channel 700,3609,6,"[array([ 0.00463662, -0.01660204, -0.03051065, ..., -0.04388904,
+       -0.0439386 ,  0.0342081 ], dtype=float32)]",[0.3989401874199544],True
+SemSearch_ES-70,ranking_rel_t100_d2_cv,Virgin_Radio_Italia,area,"FM frequencies in Italy and Monaco, DAB, DAB+, DVB-S on Hotbird and wo",3606,7,"[array([ 0.00463662, -0.01660204, -0.03051065, ..., -0.0909904 ,
+       -0.00143988,  0.00145264], dtype=float32)]",[0.5651996382579242],False
+SemSearch_ES-93,ranking_utility_t100_d3_cv,Toyota_Tundra,manufacturer,Toyota,3684,1,"[array([ 0.01370545, -0.00354311, -0.01738317, ...,  0.04990743,
+       -0.03959166,  0.06929081], dtype=float32)]",[0.5699967560425435],False
+SemSearch_ES-93,ranking_utility_t100_d3_cv,Toyota_Tundra,relatedMeanOfTransportation,Toyota_Sequoia,3688,2,"[array([ 0.01370545, -0.00354311, -0.01738317, ..., -0.0045772 ,
+       -0.02571172, -0.0518118 ], dtype=float32)]",[0.8981166002407704],False
+SemSearch_ES-93,ranking_utility_t100_d3_cv,Toyota_Tundra,predecessor,Toyota_T100,3686,3,"[array([ 0.01370545, -0.00354311, -0.01738317, ..., -0.0396474 ,
+        0.03787526, -0.07450528], dtype=float32)]",[0.48455403419882404],True
+SemSearch_ES-93,ranking_utility_t100_d3_cv,Toyota_Tundra,class,Pickup_truck,3680,4,"[array([ 0.01370545, -0.00354311, -0.01738317, ..., -0.0167237 ,
+        0.01962966, -0.01775821], dtype=float32)]",[0.7312315669909154],False
+SemSearch_ES-93,ranking_utility_t100_d3_cv,Toyota_Tundra,assembly,Toyota_Motor_Manufacturing_Indiana,3678,5,"[array([ 0.01370545, -0.00354311, -0.01738317, ..., -0.04075249,
+       -0.04075249, -0.03411811], dtype=float32)]",[0.5218938482061063],False
+SemSearch_LS-10,ranking_rel_t100_d2_cv,Antonia_Kidman,relatives,Nicole_Kidman,3763,1,"[array([ 0.02259234,  0.07813992,  0.10968957, ..., -0.09190798,
+        0.06308934, -0.06297907], dtype=float32)]",[0.3494893428936635],True
+SemSearch_LS-10,ranking_rel_t100_d2_cv,Antonia_Kidman,occupation,Antonia_Kidman__1 | Journalist,3755 | 3756,2 | 3,"[array([0.02259234, 0.07813992, 0.10968957, ..., 0.04798678, 0.04798678,
+       0.04476998], dtype=float32), array([ 0.02259234,  0.07813992,  0.10968957, ..., -0.0205225 ,
+       -0.02051402,  0.07565116], dtype=float32)]","[0.5028378558412229, 0.5227288869276677]",False
+SemSearch_LS-10,ranking_rel_t100_d2_cv,Antonia_Kidman,spouse,Angus Hawley | Craig Marran,3769 | 3770,4 | 6,"[array([ 0.02259234,  0.07813992,  0.10968957, ...,  0.03896954,
+        0.03894349, -0.03897107], dtype=float32), array([ 0.02259234,  0.07813992,  0.10968957, ...,  0.07988936,
+       -0.03487099,  0.02772801], dtype=float32)]","[0.5959205445900594, 0.5650338442131911]",False
+SemSearch_LS-10,ranking_rel_t100_d2_cv,Antonia_Kidman,residence,Singapore,3764,5,"[array([ 0.02259234,  0.07813992,  0.10968957, ..., -0.02339869,
+       -0.02546877,  0.0172789 ], dtype=float32)]",[0.5421410766497289],False
+SemSearch_LS-10,ranking_rel_t100_d2_cv,Antonia_Kidman,shortDescription,Australian journalist,3765,7,"[array([ 0.02259234,  0.07813992,  0.10968957, ..., -0.04622313,
+       -0.04581426,  0.0457906 ], dtype=float32)]",[0.5572546501711045],False
+SemSearch_LS-3,ranking_rel_t100_d2_cv,Apollo_11,terminology,Astronaut,3863,1,"[array([ 0.06518745,  0.0315637 ,  0.03487124, ..., -0.04257035,
+       -0.04257035, -0.0426278 ], dtype=float32)]",[0.6158054214969312],False
+SemSearch_LS-3,ranking_rel_t100_d2_cv,Apollo_11,crewMembers,Michael_Collins_(astronaut),3830,2,"[array([ 0.06518745,  0.0315637 ,  0.03487124, ...,  0.03712245,
+        0.03712533, -0.03712247], dtype=float32)]",[0.46396603109985934],True
+SemSearch_LS-3,ranking_rel_t100_d2_cv,Apollo_11,orbitReference,Lunar_orbit,3852,3,"[array([ 0.06518745,  0.0315637 ,  0.03487124, ..., -0.06050636,
+       -0.06036367,  0.06036367], dtype=float32)]",[0.6239260663345491],False
+SemSearch_LS-3,ranking_rel_t100_d2_cv,Apollo_11,title,"Apollo 11 ""For All of Mankind"" : Neil Armstrong Landing On The Moon – ",3864 | 3865 | 3866,4 | 5 | 6,"[array([ 0.06518745,  0.0315637 ,  0.03487124, ..., -0.08383955,
+       -0.00600531,  0.084483  ], dtype=float32), array([ 0.06518745,  0.0315637 ,  0.03487124, ...,  0.04646593,
+       -0.06845114, -0.04648226], dtype=float32), array([0.06518745, 0.0315637 , 0.03487124, ..., 0.04193459, 0.04193457,
+       0.04202489], dtype=float32)]","[0.5382332005605136, 0.5084376600638066, 0.5225716647759114]",False
+SemSearch_LS-3,ranking_rel_t100_d2_cv,Apollo_11,position,Command Module Pilot,3854,7,"[array([0.06518745, 0.0315637 , 0.03487124, ..., 0.0457982 , 0.04579829,
+       0.0457982 ], dtype=float32)]",[0.6478431266799604],False
+SemSearch_LS-33,ranking_rel_t100_d2_cv,Northwest_Territories,entityadjective,Territorial,3888,1,"[array([-0.06394535, -0.15232465, -0.02481578, ..., -0.05691956,
+       -0.05691956, -0.05692615], dtype=float32)]",[0.6811591652289067],False
+SemSearch_LS-33,ranking_rel_t100_d2_cv,Northwest_Territories,demonym,Northwest Territorian,3885,2,"[array([-0.06394535, -0.15232465, -0.02481578, ..., -0.04573909,
+        0.04573909, -0.04544472], dtype=float32)]",[0.4516481873646413],True
+SemSearch_LS-33,ranking_rel_t100_d2_cv,Northwest_Territories,premierparty,Consensus_government_in_Canada,3919,3,"[array([-0.06394535, -0.15232465, -0.02481578, ..., -0.03490547,
+        0.03490613,  0.03490613], dtype=float32)]",[0.6611564946427976],False
+SemSearch_LS-33,ranking_rel_t100_d2_cv,Northwest_Territories,viceroytype,Commissioner,3925,4,"[array([-0.06394535, -0.15232465, -0.02481578, ...,  0.03558757,
+       -0.03558757,  0.04129328], dtype=float32)]",[0.6054444094255601],False
+SemSearch_LS-33,ranking_rel_t100_d2_cv,Northwest_Territories,legislature,Legislative Assembly of the Northwest Territories,3901,5,"[array([-0.06394535, -0.15232465, -0.02481578, ...,  0.04680087,
+       -0.04959293, -0.0467516 ], dtype=float32)]",[0.6545005408182775],False
+SemSearch_LS-43,ranking_imp_t100_d2_cv,1_Corinthians_11,category,Pauline_epistles,3988,1,"[array([ 0.09511222,  0.01489964, -0.09432133, ...,  0.08544726,
+       -0.00727186, -0.00734548], dtype=float32)]",[0.5602295701459085],False
+SemSearch_LS-43,ranking_imp_t100_d2_cv,1_Corinthians_11,biblepart,New_Testament,3985,2,"[array([ 0.09511222,  0.01489964, -0.09432133, ...,  0.03120968,
+        0.03120968, -0.0311402 ], dtype=float32)]",[0.4822170999899541],True
+SemSearch_LS-43,ranking_imp_t100_d2_cv,1_Corinthians_11,book,First_Epistle_to_the_Corinthians,3986,3,"[array([ 0.09511222,  0.01489964, -0.09432133, ..., -0.07334109,
+        0.0723753 ,  0.07255856], dtype=float32)]",[0.7038478520765935],False
+SemSearch_LS-43,ranking_imp_t100_d2_cv,1_Corinthians_11,nextletter,chapter 12,3990,4,"[array([ 0.09511222,  0.01489964, -0.09432133, ...,  0.0274435 ,
+        0.06530138,  0.02744257], dtype=float32)]",[0.6012746808186208],False
+SemSearch_LS-43,ranking_imp_t100_d2_cv,1_Corinthians_11,previousletter,chapter 10,3992,5,"[array([ 0.09511222,  0.01489964, -0.09432133, ..., -0.00420943,
+       -0.07915016, -0.00423981], dtype=float32)]",[0.5325841051593457],False
+TREC_Entity-2,ranking_imp_t100_d2_cv,Karen_Spärck_Jones,birthPlace,Yorkshire | Huddersfield,3998 | 3997,1 | 4,"[array([ 0.0201472 , -0.07997946, -0.00252206, ..., -0.02221466,
+       -0.00815326, -0.02250113], dtype=float32), array([ 0.0201472 , -0.07997946, -0.00252206, ..., -0.02323267,
+        0.00961154, -0.00618439], dtype=float32)]","[0.6106460546210443, 0.5809912164762651]",False
+TREC_Entity-2,ranking_imp_t100_d2_cv,Karen_Spärck_Jones,birthYear,1935,3999,2,"[array([ 0.0201472 , -0.07997946, -0.00252206, ..., -0.04605492,
+        0.06781646,  0.06941007], dtype=float32)]",[0.5504002538576757],False
+TREC_Entity-2,ranking_imp_t100_d2_cv,Karen_Spärck_Jones,birthDate,1935-08-26,3996,3,"[array([ 0.0201472 , -0.07997946, -0.00252206, ..., -0.03447438,
+       -0.08372908, -0.03557877], dtype=float32)]",[0.5080553819492494],False
+TREC_Entity-2,ranking_imp_t100_d2_cv,Karen_Spärck_Jones,shortDescription,Computer_science,4018,5,"[array([ 0.0201472 , -0.07997946, -0.00252206, ...,  0.0806798 ,
+       -0.04223594, -0.04214746], dtype=float32)]",[0.49843534501940356],True
+TREC_Entity-2,ranking_imp_t100_d2_cv,Karen_Spärck_Jones,dateOfDeath,2007-04-04,4010,6,"[array([ 0.0201472 , -0.07997946, -0.00252206, ..., -0.02863134,
+        0.06220178, -0.01035656], dtype=float32)]",[0.6586974007144605],False
+TREC_Entity-9,ranking_rel_t100_d2_cv,Bernard_Greenhouse,occupation,Bernard_Greenhouse__1 | Cello,4061 | 4062,1 | 5,"[array([-0.02383172, -0.0573587 , -0.00520988, ..., -0.02427105,
+       -0.04218013, -0.02430224], dtype=float32), array([-0.02383172, -0.0573587 , -0.00520988, ...,  0.0417807 ,
+       -0.10780506,  0.04137071], dtype=float32)]","[0.49573186459690677, 0.49111991795450793]",True
+TREC_Entity-9,ranking_rel_t100_d2_cv,Bernard_Greenhouse,shortDescription,American musician,4067,2,"[array([-0.02383172, -0.0573587 , -0.00520988, ..., -0.06945615,
+       -0.06935833,  0.06704298], dtype=float32)]",[0.5030542430534993],False
+TREC_Entity-9,ranking_rel_t100_d2_cv,Bernard_Greenhouse,birthPlace,"Newark,_New_Jersey",4056,3,"[array([-0.02383172, -0.0573587 , -0.00520988, ...,  0.07592317,
+        0.01784493, -0.08929922], dtype=float32)]",[0.5736046792075072],False
+TREC_Entity-9,ranking_rel_t100_d2_cv,Bernard_Greenhouse,deathPlace,"Wellfleet,_Massachusetts",4059,4,"[array([-0.02383172, -0.0573587 , -0.00520988, ..., -0.02153248,
+        0.02098721, -0.02276638], dtype=float32)]",[0.5907827862605487],False
+TREC_Entity-9,ranking_rel_t100_d2_cv,Bernard_Greenhouse,spouse,Aurora de la Luz Fernandez y Menendez,4068,6,"[array([-0.02383172, -0.0573587 , -0.00520988, ..., -0.02512388,
+        0.0298476 , -0.09675251], dtype=float32)]",[0.5383995142832433],False
